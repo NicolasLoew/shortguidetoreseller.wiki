@@ -9,16 +9,8 @@ Project thread created at LET: https://www.lowendtalk.com/discussion/145997/a-sh
 
 **Chapters**
 1.) _Introduction_ (10%; WIP) [ ]
-.
-.
-.
-.
-.
-.
-.
-.
-.
-.
+
+
 
 **Critical reading by a couple of selected individuals before release** [ ]
 
