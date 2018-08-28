@@ -13,9 +13,9 @@ Project thread created at LET: https://www.lowendtalk.com/discussion/145997/a-sh
 <br>
 
 
-**Critical reading by a couple of selected individuals before release** [ ]
-<br>
-**Looking for a release plattform and/or means of distribution** (80%) [ ]
-<br>
-**Public release** [ ]
+**Critical reading by a couple of selected individuals before release** [ ] <br>
+
+**Looking for a release plattform and/or means of distribution** (80%) [ ] <br>
+
+**Public release** [ ] <br>
 <br>
